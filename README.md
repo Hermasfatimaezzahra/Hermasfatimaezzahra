@@ -1,7 +1,4 @@
 # Fatima Ezzahra Hermas
-Étudiante en Master Intelligence Artificielle (FSSM, Université Cadi Ayyad) · Data & Machine Learning
-
-🎯 Recherche un stage PFE en IA / Data à partir de février 2027 (Agadir, Rabat ou à distance)
 
 ## Projets
 - **[image-to-image-jour-nuit](https://github.com/Hermasfatimaezzahra/image-to-image-jour-nuit)** : traduction d'images jour → nuit (U-Net, pix2pix, CycleGAN, CUT) comparée à des modèles de diffusion récents, avec une application de démonstration.
